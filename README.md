@@ -3,12 +3,13 @@
 ## Membres
  
 | Membre | 
-|---|
-| Assitan Mama DEMBELE |
-| Adama Konsé DIARRA |
-| Aminata DIARRA |
-| Mahati DIAWARA |
-| Aïssata KEBE |
+|---|---|
+| Assitan Mama DEMBELE | Architecte |
+| Adama Konsé DIARRA |Chef de projet |
+| Aminata DIARRA |Développeur|
+| Mahati DIAWARA | Testeur |
+| Aïssata KEBE | Analyste |
+
  
 ## Description du projet
  
@@ -33,4 +34,4 @@ BiblioFac est un logiciel de gestion pour la bibliothèque de la faculté. Il re
 ## Outils utilisés
 - Git et GitHub (gestion de version)
 - VS Code (éditeur)
-- draw.io ou StarUML (diagrammes UML)
+- draw.io (diagrammes UML)
